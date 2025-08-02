@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ubiza - Bills Payment</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <div class="container header-content">
+      <a href="index.html" class="logo">Ubiza</a>
+      <nav class="nav-menu">
+        <ul class="nav-list">
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="login.html" class="nav-link">Login</a></li>
+          <li><a href="signup.html" class="nav-link">Signup</a></li>
+          <li><a href="dashboard.html" class="nav-link">Dashboard</a></li>
+          <li><a href="bvn-nin.html" class="nav-link">BVN</a></li>
+
+        </ul>
+      </nav>
+      <button class="menu-toggle" aria-label="Toggle navigation">
+        <span class="hamburger"></span>
+      </button>
+    </div>
+  </header>
+
+  <main class="dashboard-page">
+    <div class="container dashboard-layout">
+      <aside class="sidebar">
+        <nav class="sidebar-nav">
+          <ul>
+            <li><a href="dashboard.html" class="sidebar-link">Overview</a></li>
+            <li><a href="bills.html" class="sidebar-link active">Bills</a></li>
+            <!-- <li><a href="#" class="sidebar-link">Credit</a></li>
+            <li><a href="#" class="sidebar-link">Investments</a></li>
+            <li><a href="#" class="sidebar-link">Settings</a></li> -->
+            <li><a href="login.html" class="sidebar-link logout">Logout</a></li>
+          </ul>
+        </nav>
+      </aside>
+      <section class="main-content">
+        <h2 class="section-title" style="color: #fff;">Bills Payment</h2>
+        <div class="content-card">
+          <h3>Pay Your Bills Easily</h3>
+          <p class="card-description">This section allows you to pay various bills like electricity, water, internet, and more, quickly and securely.</p>
+          <div class="bill-options">
+  <div class="bill-item">
+    <img src="Images/light-bulb.png" alt="Electricity Bill">
+    <h4>Electricity</h4>
+    <!-- <div class="cashback-badge">Up to 6%</div> -->
+  </div>
+  <div class="bill-item">
+    <img src="Images/phone.png" alt="Airtime">
+    <h4>Airtime</h4>
+    <!-- <div class="cashback-badge">Up to 5%</div> -->
+  </div>
+  <div class="bill-item">
+    <img src="Images/mobile-data.png" alt="Internet Bill">
+    <h4>Data</h4>
+    <!-- <div class="cashback-badge">Up to 4%</div> -->
+  </div>
+  <div class="bill-item">
+    <img src="Images/transference.png" alt="Transfer">
+    <h4>Transfer</h4>
+  </div>
+  <div class="bill-item">
+    <img src="Images/tv-solid-full.svg" alt="TV Subscription">
+    <h4>TV</h4>
+    <!-- <div class="cashback-badge">Up to 3%</div> -->
+  </div>
+  <div class="bill-item">
+    <img src="Images/building-columns-solid-full.svg" alt="Education Fees">
+    <h4>Education</h4>
+  </div>
+</div>
+          <button class="button primary mt-4" style="background-color: #194dbe; color: #fff; margin-top: 15px;">Proceed to Pay</button>
+        </div>
+      </section>
+    </div>
+  </main>
+
+
+
+  <script src="script.js"></script>
+</body>
+</html>

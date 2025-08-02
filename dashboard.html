@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ubiza - User Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <div class="container header-content">
+      <a href="index.html" class="logo">Ubiza</a>
+      <nav class="nav-menu">
+        <ul class="nav-list">
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="login.html" class="nav-link">Login</a></li>
+          <li><a href="signup.html" class="nav-link">Signup</a></li>
+          <li><a href="dashboard.html" class="nav-link active">Dashboard</a></li>
+          <li><a href="bvn-nin.html" class="nav-link">BVN</a></li>
+
+        </ul>
+      </nav>
+      <button class="menu-toggle" aria-label="Toggle navigation">
+        <span class="hamburger"></span>
+      </button>
+    </div>
+  </header>
+
+  <main class="dashboard-page">
+    <div class="container dashboard-layout">
+      <aside class="sidebar">
+        <nav class="sidebar-nav">
+          <ul>
+            <li><a href="dashboard.html" class="sidebar-link active">Overview</a></li>
+            <li><a href="bills.html" class="sidebar-link">Bills</a></li>
+            <!-- <li><a href="#" class="sidebar-link">Credit</a></li>
+            <li><a href="#" class="sidebar-link">Investments</a></li>
+            <li><a href="#" class="sidebar-link">Settings</a></li> -->
+            <li><a href="login.html" class="sidebar-link logout">Logout</a></li>
+          </ul>
+        </nav>
+      </aside>
+      <section class="main-content">
+        <h2 class="section-title" style="color: #fff;">Welcome, User!</h2>
+        <div class="dashboard-grid">
+          <div class="content-card summary-card">
+            <h3>Account Balance</h3>
+            <p class="balance-amount">N1,250.00</p>
+            <button class="button primary small">Fund Account</button>
+          </div>
+          <div class="content-card summary-card">
+            <h3>Recent Transactions</h3>
+            <ul>
+              <li>Electricity Bill - N50.00 <span class="transaction-date">2025-07-28</span></li>
+              <li>Investment Deposit - N200.00 <span class="transaction-date">2025-07-25</span></li>
+              <li>Internet Bill - N30.00 <span class="transaction-date">2025-07-20</span></li>
+            </ul>
+            <a href="#" class="button outline small mt-4">View All</a>
+          </div>
+          <div class="content-card chart-card">
+            <h3>Spending Overview</h3>
+            <img src="Images/undraw_growing_am8t.svg" alt="Spending Chart" class="chart-placeholder">
+          </div>
+          <div class="content-card quick-actions-card">
+            <h3>Quick Actions</h3>
+            <div class="quick-actions-grid">
+              <button class="button outline">Pay Bill</button>
+              <button class="button outline">Apply for Credit</button>
+              <button class="button outline">Make Investment</button>
+              <button class="button outline">Transfer Funds</button>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+
+
+  <script src="script.js"></script>
+</body>
+</html>
